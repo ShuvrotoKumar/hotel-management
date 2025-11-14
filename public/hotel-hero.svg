@@ -1,0 +1,10 @@
+// Placeholder image for hotel hero section
+export default async function handler(req, res) {
+  res.setHeader('Content-Type', 'image/svg+xml');
+  res.status(200).send(`
+    <svg width="1200" height="400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="1200" height="400" fill="#11243e" />
+      <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="48" fill="#fff" font-family="Arial, sans-serif">HOTEL HERO</text>
+    </svg>
+  `);
+}
